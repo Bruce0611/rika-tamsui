@@ -1,0 +1,11 @@
+# 內部營運、提案、優化紀錄與原始備份（不上傳至公開網站儲存庫）
+_assets_original/
+_publish/
+monthly-reports/
+*.pptx
+*.pdf
+*.md
+*.json
+index-rika-night.html
+_prev_*.html
+_mp_*.html
