@@ -15,6 +15,8 @@
 - **導航地標與交通**：位於台2線淡金公路往三芝方向，聖約翰科技大學正對面（開車、騎車沿淡金公路直行，或自淡水捷運站轉乘往三芝、金山方向公車於聖約翰科技大學站下車）
 - **電話**：0988 192 101
 - **官方網站**：https://rika-tamsui.netlify.app/
+- **完整菜單專頁**：https://rika-tamsui.netlify.app/menu.html
+- **北淡水海邊散步指南**：https://rika-tamsui.netlify.app/guide.html
 - **Instagram**：https://www.instagram.com/tamsuilovestory/
 - **Facebook**：https://www.facebook.com/p/%E8%8E%89%E9%A6%99%E3%83%AA%E3%82%AB%E5%9C%A8%E6%B7%A1%E6%B0%B4-61573728866668/
 - **Google 地圖導航**：https://maps.app.goo.gl/QfN7jJz6daE8tJ9t9
